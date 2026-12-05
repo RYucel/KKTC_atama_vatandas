@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T03:56:07Z",
+  "generated": "2026-12-05T11:31:32Z",
   "source": "https://basimevi.gov.ct.tr",
   "categories": [
     "atama",
@@ -230,8 +230,8 @@
       }
     },
     "2026": {
-      "issues": 231,
-      "decisions": 4484,
+      "issues": 232,
+      "decisions": 4485,
       "counts": {
         "atama": 76,
         "gorevden_alma": 45,
